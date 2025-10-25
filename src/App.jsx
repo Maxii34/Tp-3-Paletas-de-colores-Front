@@ -1,10 +1,15 @@
+import { Inicio } from "./components/pages/Inicio"
+import { Footer } from "./components/shared/Footer"
 
 
 function App() {
 
   return (
     <>
-      <div></div>
+      <main className="container">
+        <Inicio />
+      </main>
+      <Footer />
     </>
   )
 }

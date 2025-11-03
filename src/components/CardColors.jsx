@@ -3,6 +3,9 @@ import { obtenerColoresID } from "../helpers/queries";
 
 
 export const CardColors = ({ color }) => {
+
+
+  
   return (
     <>
       <div className="bg-slate-800 rounded-lg shadow-xl p-4 w-64 transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 my-2">

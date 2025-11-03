@@ -14,3 +14,15 @@ export const listarColores = async ()=>{
         return null
     }
 }
+
+export const obtenerColoresID = async (id)=>{
+    try {
+        const respuesta = await fetch(`${colorBackend}/${id}`)
+        console.log(respuesta)
+        return respuesta
+    } catch (error) {
+        console.error(error)
+        return null
+    }
+}
+

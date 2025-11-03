@@ -1,4 +1,6 @@
 import { Eye, Edit, Trash2 } from "lucide-react";
+import { obtenerColoresID } from "../helpers/queries";
+
 
 export const CardColors = ({ color }) => {
   return (

@@ -1,18 +1,22 @@
 import { Eye, Edit, Trash2 } from "lucide-react";
 
-export const CardColors = () => {
+export const CardColors = ({ color }) => {
   return (
     <>
       <div className="bg-slate-800 rounded-lg shadow-xl p-4 w-64 transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 my-2">
-        <h3 className="text-slate-300 text-sm mb-3">Nombre color: </h3>
+        <h3 className="text-slate-300 text-sm mb-3">
+          Nombre color: {color.nombreColor}
+        </h3>
 
         {/* Área de color con gradiente de fondo */}
         <div className="bg-slate-700 rounded-lg p-4 mb-4">
           <div
-            className="w-full h-30 rounded shadow-md"
-            style={{ backgroundColor: "#4F46E5" }}
+            className="w-full h-24 rounded shadow-md"
+            style={{ backgroundColor: color.hexadecimal || color.nombreColor }}
           ></div>
-          <h3 className="text-slate-300 text-sm mt-2">Hexadecimal: #4F46E5</h3>
+          <h3 className="text-slate-300 text-sm mt-2">
+            Hexadecimal: {color.hexadecimal || "No disponible"}
+          </h3>
         </div>
 
         {/* Botones */}

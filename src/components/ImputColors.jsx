@@ -10,8 +10,12 @@ export const ImputColors = () => {
 
   const onSubmit = (data) => {
     console.log(data);
+
+
+
     reset();
   };
+
 
   return (
     <>
@@ -60,6 +64,14 @@ export const ImputColors = () => {
                     className="w-full px-4 py-3 bg-white border border-slate-300 rounded-md focus:outline-none focus:ring-2 focus:ring-indigo-500 text-slate-700 placeholder-slate-400"
                     placeholder="Ingrese el código ej #4F46E5"
                     {...register("hexadecimal", {
+                      minLength: {
+                        value: 7,
+                        message: "Debe tener al menos 7 caracteres",
+                      },
+                      maxLength: {
+                        value: 7,
+                        message: "Debe tener como máximo 7 caracteres",
+                      },
                       pattern: {
                         value: /^#([0-9A-Fa-f]{3}|[0-9A-Fa-f]{6})$/,
                         message: "Formato inválido. Ejemplo: #FF5733",

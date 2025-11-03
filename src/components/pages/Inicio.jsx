@@ -10,6 +10,7 @@ export const Inicio = () => {
         <CardColors />
         <CardColors />
         <CardColors />
+        <CardColors />
       </div>
     </div>
   );

@@ -1,12 +1,13 @@
 import { Inicio } from "./components/pages/Inicio"
 import { Footer } from "./components/shared/Footer"
-
+import { Menu } from "./components/shared/menu"
 
 function App() {
 
   return (
     <>
-      <main className="container">
+      <Menu />
+      <main className="container mx-auto px-4">
         <Inicio />
       </main>
       <Footer />

@@ -9,9 +9,10 @@ export const CardColors = () => {
         {/* Área de color con gradiente de fondo */}
         <div className="bg-slate-700 rounded-lg p-4 mb-4">
           <div
-            className="w-full h-24 rounded shadow-md"
-            //style={{ backgroundColor: colorHex }}
+            className="w-full h-30 rounded shadow-md"
+            style={{ backgroundColor: "#4F46E5" }}
           ></div>
+          <h3 className="text-slate-300 text-sm mt-2">Hexadecimal: #4F46E5</h3>
         </div>
 
         {/* Botones */}

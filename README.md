@@ -1,16 +1,68 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 🎨 Paleta de Colores
 
-Currently, two official plugins are available:
+¡Una aplicación web simple e intuitiva para administrar tu propia paleta de colores!
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Deploy
 
-## React Compiler
+**[Puedes ver el proyecto desplegado aquí](URL_DEL_DEPLOY)**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 📝 Descripción
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+**Paleta de Colores** es una aplicación web construida con React que te permite crear, visualizar, editar y eliminar colores de una manera sencilla y rápida. 
+
+---
+
+## ✨ Características
+
+-   **Visualización de colores:** Mira todos tus colores guardados en una atractiva grilla.
+-   **Añadir nuevos colores:** Agrega nuevos colores a tu paleta especificando un nombre y seleccionando el color con un selector de color.
+-   **Editar colores:** ¿Te equivocaste? ¡No hay problema! Edita el nombre y el valor hexadecimal de cualquier color.
+-   **Eliminar colores:** Limpia tu paleta eliminando los colores que ya no necesites.
+-   **Diseño responsivo:** Accede y gestiona tu paleta de colores desde cualquier dispositivo.
+
+---
+
+## 🛠️ Tecnologías Utilizadas
+
+-   **[React](https://reactjs.org/)** - Una biblioteca de JavaScript para construir interfaces de usuario.
+-   **[Vite](https://vitejs.dev/)** - Un entorno de desarrollo local ultrarrápido para proyectos web modernos.
+-   **[Tailwind CSS](https://tailwindcss.com/)** - Un framework de CSS que prioriza la utilidad para un diseño rápido.
+-   **[DaisyUI](https://daisyui.com/)** - Un plugin de Tailwind CSS para crear componentes de interfaz de usuario.
+-   **[SweetAlert2](https://sweetalert2.github.io/)** - Para alertas y modales atractivos y personalizables.
+-   **[Lucide React](https://lucide.dev/guide/packages/lucide-react)** - Una hermosa y consistente biblioteca de iconos.
+
+---
+
+## 📦 Instalación y Uso
+
+1.  **Clona el repositorio:**
+    ```bash
+    git clone https://github.com/tu-usuario/tu-repositorio.git
+    ```
+
+2.  **Instala las dependencias:**
+    ```bash
+    npm install
+    ```
+
+3.  **Inicia el servidor de desarrollo:**
+    ```bash
+    npm run dev
+    ```
+
+¡Y listo! Abre [http://localhost:5173](http://localhost:5173) en tu navegador para ver la aplicación en acción.
+
+---
+
+## 👨‍💻 Autor
+
+- Maximiliano Ordoñez
+
+---
+
+## 📄 Backend del proyecto.
+
+- [Repositorio](https://github.com/Maxii34/Tp-4-PaletasDeColores-Backend)

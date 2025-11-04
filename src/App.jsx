@@ -1,6 +1,6 @@
 import { Inicio } from "./components/pages/Inicio"
 import { Footer } from "./components/shared/Footer"
-import { Menu } from "./components/shared/menu"
+import { Menu } from "./components/shared/Menu"
 
 function App() {
 

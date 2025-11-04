@@ -1,10 +1,40 @@
 import { Eye, Edit, Trash2 } from "lucide-react";
-import { obtenerColoresID } from "../helpers/queries";
+import { borrarColoresID } from "../helpers/queries";
+import Swal from "sweetalert2";
 
+export const CardColors = ({ color, obtenerColores }) => {
 
-export const CardColors = ({ color }) => {
-
-
+  const eliminarColores = () => {
+    Swal.fire({
+      title: "¿Estás seguro?",
+      text: "Esta acción no se puede deshacer.",
+      icon: "warning",
+      showCancelButton: true,
+      confirmButtonText: "Sí, eliminar",
+      cancelButtonText: "Cancelar",
+      confirmButtonColor: "#d33",
+      cancelButtonColor: "#3085d6",
+    }).then(async (result) => {
+      if (result.isConfirmed) {
+        const respuesta = await borrarColoresID(color._id);
+        if (respuesta.status === 200) {
+          await obtenerColores();
+          Swal.fire({
+            title: "Eliminado!",
+            text: "El color ha sido eliminada.",
+            icon: "success",
+            confirmButtonColor: "#28a745",
+          });
+        } else {
+          Swal.fire({
+            title: "Ocurrio un error",
+            text: "El color no pudo ser eliminada.",
+            icon: "error",
+          });
+        }
+      }
+    });
+  };
   
   return (
     <>
@@ -32,7 +62,7 @@ export const CardColors = ({ color }) => {
           <button className="flex items-center gap-1.5 bg-yellow-600 hover:bg-yellow-700 text-white font-medium px-3 py-2 rounded shadow-md transition-colors duration-200">
             <Edit className="w-4 h-4" />
           </button>
-          <button className="flex items-center gap-1.5 bg-red-600 hover:bg-red-700 text-white font-medium px-3 py-2 rounded shadow-md transition-colors duration-200">
+          <button onClick={eliminarColores}  className="flex items-center gap-1.5 bg-red-600 hover:bg-red-700 text-white font-medium px-3 py-2 rounded shadow-md transition-colors duration-200">
             <Trash2 className="w-4 h-4" />
           </button>
         </div>

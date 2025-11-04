@@ -21,7 +21,7 @@ export const crearColores = async (color) => {
       headers: {
         "Content-Type": "application/json",
       },
-      body: JSON.stringify(color),
+      body:JSON.stringify(color),
     });
     console.log(respuesta);
     return respuesta;

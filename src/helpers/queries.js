@@ -72,3 +72,4 @@ export const borrarColoresID = async (id) => {
     return null;
   }
 };
+

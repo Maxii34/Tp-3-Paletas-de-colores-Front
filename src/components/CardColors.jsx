@@ -2,7 +2,7 @@ import { Eye, Edit, Trash2 } from "lucide-react";
 import { borrarColoresID } from "../helpers/queries";
 import Swal from "sweetalert2";
 
-export const CardColors = ({ color, obtenerColores }) => {
+export const CardColors = ({ color, obtenerColores, abrirModalEditar }) => {
 
   const eliminarColores = () => {
     Swal.fire({
@@ -43,7 +43,6 @@ export const CardColors = ({ color, obtenerColores }) => {
           Nombre color: {color.nombreColor}
         </h3>
 
-        {/* Área de color con gradiente de fondo */}
         <div className="bg-slate-700 rounded-lg p-4 mb-4">
           <div
             className="w-full h-24 rounded shadow-md"
@@ -54,12 +53,11 @@ export const CardColors = ({ color, obtenerColores }) => {
           </h3>
         </div>
 
-        {/* Botones */}
         <div className="flex justify-end gap-1.5">
-          <button className="flex items-center gap-1.5 bg-blue-600 hover:bg-blue-700 text-white font-medium px-3 py-2 rounded shadow-md transition-colors duration-200">
+          {/*<button className="flex items-center gap-1.5 bg-blue-600 hover:bg-blue-700 text-white font-medium px-3 py-2 rounded shadow-md transition-colors duration-200">
             <Eye className="w-4 h-4" />
-          </button>
-          <button className="flex items-center gap-1.5 bg-yellow-600 hover:bg-yellow-700 text-white font-medium px-3 py-2 rounded shadow-md transition-colors duration-200">
+          </button>*/}
+          <button onClick={() => abrirModalEditar(color)} className="flex items-center gap-1.5 bg-yellow-600 hover:bg-yellow-700 text-white font-medium px-3 py-2 rounded shadow-md transition-colors duration-200">
             <Edit className="w-4 h-4" />
           </button>
           <button onClick={eliminarColores}  className="flex items-center gap-1.5 bg-red-600 hover:bg-red-700 text-white font-medium px-3 py-2 rounded shadow-md transition-colors duration-200">
